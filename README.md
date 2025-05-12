@@ -1,4 +1,4 @@
-# lucapiombo.github.io
+# Personal Website
 
 Welcome to my personal website! This repository hosts the source code and content for [lucapiombo.github.io](https://lucapiombo.github.io), a simple yet elegant personal site built to showcase my work, projects, and interests.
 
